@@ -1,0 +1,65 @@
+/* 1. Reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+ul,
+ol {
+    /* 删除小圆点 */
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 12px;
+    font-size: 13px;
+    line-height: 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btn--preview {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+}
+
+.btn--preview:hover {
+    background-color: #bfdbfe;
+}
+
+.btn--edit {
+    color: #374151;
+    background-color: #f3f4f6;
+}
+
+.btn--edit:hover {
+    background-color: #e5e7eb;
+}
+
+.btn--danger {
+    color: #b91c1c;
+    background-color: #fee2e2;
+}
+
+.btn--danger:hover {
+    background-color: #fecaca;
+}

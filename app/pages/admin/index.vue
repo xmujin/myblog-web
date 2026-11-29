@@ -10,7 +10,7 @@ definePageMeta({
   layout: 'admin',
 })
 
-const { data } = await useFetch('/api/hello')
+// const { data } = await useFetch('/api/hello')
 </script>
 
 <style lang="scss" scoped>

@@ -5,4 +5,5 @@ export default defineNuxtConfig({
   routeRules : {
     '/admin/**': { ssr: false },
   },
+  css: ['~/assets/css/main.css']
 })
